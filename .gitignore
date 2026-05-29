@@ -1,0 +1,21 @@
+# Secrets — NEVER commit the real key (keep the .example template)
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp

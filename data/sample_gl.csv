@@ -1,0 +1,26 @@
+id,date,description,amount,fund,account
+GL-001,2026-03-02,Wire transfer to Acme Realty LLC - Property acquisition,1250000.00,RE-Fund-I,Cash-Operating
+GL-002,2026-03-03,Management fee - Q1 2026,87500.00,RE-Fund-I,Mgmt-Fees
+GL-003,2026-03-04,Distribution payment to LP investors,2400000.00,RE-Fund-I,Distributions
+GL-004,2026-03-05,Wire to Sterling Property Mgmt - Operating expenses,42350.00,RE-Fund-II,Property-Ops
+GL-005,2026-03-06,Capital call - Fund III drawdown #4,5000000.00,RE-Fund-III,Capital-Calls
+GL-006,2026-03-09,Wire transfer - Brookline Holdings - Due diligence,15000.00,RE-Fund-II,DD-Costs
+GL-007,2026-03-10,Property tax payment - Building 47 Q1,68450.00,RE-Fund-I,Real-Estate-Tax
+GL-008,2026-03-11,Refinancing fee - Loan ABC-2024,125000.00,RE-Fund-II,Financing-Fees
+GL-009,2026-03-12,Wire to Hillcrest Equity - Co-investment,1750000.00,RE-Fund-I,Investments
+GL-010,2026-03-13,Insurance premium - Annual property coverage,234500.00,RE-Fund-I,Insurance
+GL-011,2026-03-16,Wire transfer to Acme Realty LLC - Closing costs,28750.00,RE-Fund-I,Acquisition-Costs
+GL-012,2026-03-17,Distribution payment to LP investors,1200000.00,RE-Fund-II,Distributions
+GL-013,2026-03-18,Wire to Pacific Title Co - Title insurance,18200.00,RE-Fund-III,Acquisition-Costs
+GL-014,2026-03-19,Loan interest payment - Senior debt facility,452000.00,RE-Fund-I,Interest-Expense
+GL-015,2026-03-20,Wire to Eastwood Architects - Design fees,76500.00,RE-Fund-II,Capital-Improvements
+GL-016,2026-03-23,Property acquisition - Building 92 final payment,8500000.00,RE-Fund-III,Investments
+GL-017,2026-03-24,Wire transfer - Tenant security deposit refund,12500.00,RE-Fund-I,Tenant-Deposits
+GL-018,2026-03-25,Audit fee - Q1 review,55000.00,RE-Fund-I,Professional-Fees
+GL-019,2026-03-26,Wire to Greenfield Construction - Tenant improvements,184700.00,RE-Fund-II,Capital-Improvements
+GL-020,2026-03-27,Capital call - Fund II drawdown #7,3500000.00,RE-Fund-II,Capital-Calls
+GL-021,2026-03-30,Wire transfer to Acme Realty LLC - Servicing fee,9250.00,RE-Fund-I,Property-Ops
+GL-022,2026-03-31,Foreign exchange settlement - EUR/USD,985000.00,RE-Fund-III,FX-Settlement
+GL-023,2026-04-01,Quarterly performance fee accrual,425000.00,RE-Fund-I,Performance-Fees
+GL-024,2026-04-02,Wire to Meridian Brokers - Acquisition commission,75000.00,RE-Fund-III,Acquisition-Costs
+GL-025,2026-04-03,Mortgage payment - Property 14 - Monthly,98750.00,RE-Fund-II,Debt-Service
